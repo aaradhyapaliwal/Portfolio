@@ -1,40 +1,55 @@
-# Aaradhya Paliwal — Portfolio Website
+# Aaradhya Paliwal | Flutter & AI/ML Developer
 
-Personal developer portfolio showcasing cross-platform Flutter applications, machine learning systems, and RPA automation projects. Built with modern glassmorphism UI, scroll-driven canvas frame animation, and a responsive single-page layout.
+[**Live Demo**](https://aaradya-portfolio.vercel.app/)
 
-## Tech Stack
+A high-performance, scroll-driven developer portfolio designed to showcase cross-platform applications, machine learning research, and intelligent automation systems.
 
-- **Frontend:** HTML5, CSS3 (Custom Glassmorphism, CSS Grid & Flexbox), Vanilla JavaScript
-- **Animation:** HTML5 Canvas, high-performance frame-sequencing with preloading and exponential scroll damping
-- **Deployment:** Static hosting ready (Vercel / GitHub Pages)
+## 🚀 Features
 
-## Project Structure
+*   **Scroll-Driven Canvas Animation:** Custom-engineered frame-sequencing engine that maps scroll progress to a 120-frame high-fidelity visual sequence with exponential damping for a fluid, premium feel.
+*   **Modern Glassmorphism UI:** Clean, depth-focused design system built with CSS Grid, Flexbox, and backdrop-filter techniques.
+*   **Performance Optimized:** Zero-dependency, vanilla stack for rapid load times, with lazy-loading assets and responsive mobile-first architecture.
+*   **Dynamic UX:** Active-nav observers, scroll-triggered reveals, and seamless mobile responsive menu.
+
+## 🛠 Tech Stack
+
+*   **Core:** HTML5, Modern CSS3 (Variables, Grid, Glassmorphism), Vanilla JavaScript (ES6+)
+*   **Animation Engine:** HTML5 Canvas API
+*   **Deployment:** Vercel (Production) & GitHub Pages (Fallback)
+
+## 📂 Project Structure
 
 ```text
-├── index.html          # Main single-page portfolio structure
-├── styles.css          # Design system, layout, and responsive breakpoints
+├── index.html          # Main single-page application entry
+├── styles.css          # Design tokens, responsive grid & glassmorphism rules
 ├── js/
-│   └── site.js         # Mobile navigation, active section observer, reveal animations & mailto form
+│   └── site.js         # Navigation logic, scroll-animations, and form handling
 ├── assets/
-│   └── Aaradhya_Paliwal_Resume.pdf  # Downloadable professional resume
-└── .github/
-    └── workflows/
-        pages.yml       # GitHub Actions deployment workflow
+│   └── Aaradhya_Paliwal_Resume.pdf
+└── Camera_panning_from_left_to_74f4ea50_1080p-ezgif-split/ # Animation frames
 ```
 
-## Local Preview
+## 🛠 Local Development
 
-To run the site locally for development or preview:
+1. **Clone the repo:**
+   ```bash
+   git clone https://github.com/aaradhyapaliwal/Portfolio.git
+   cd Portfolio
+   ```
 
-1. Clone or download this repository.
-2. Spin up a local static server in the root directory:
+2. **Start a local server:**
    ```bash
    python -m http.server 8080
    ```
-3. Open `http://localhost:8080` in your browser.
 
-## Contact
+3. **View at:** `http://localhost:8080`
 
-- **Email:** [2405250@kiit.ac.in](mailto:2405250@kiit.ac.in)
-- **GitHub:** [github.com/aaradhyapaliwal](https://github.com/aaradhyapaliwal)
-- **Institution:** KIIT (B.Tech CSE, Class of 2028)
+---
+
+## 📬 Contact & Links
+
+*   **Email:** [2405250@kiit.ac.in](mailto:2405250@kiit.ac.in)
+*   **GitHub:** [@aaradhyapaliwal](https://github.com/aaradhyapaliwal)
+*   **Academic:** B.Tech CSE at KIIT (Class of 2028)
+
+*Built with passion for shipping code that works across platforms.*
