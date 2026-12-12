@@ -29,23 +29,6 @@ A high-performance, scroll-driven developer portfolio designed to showcase cross
 └── Camera_panning_from_left_to_74f4ea50_1080p-ezgif-split/ # Animation frames
 ```
 
-## 🛠 Local Development
-
-1. **Clone the repo:**
-   ```bash
-   git clone https://github.com/aaradhyapaliwal/Portfolio.git
-   cd Portfolio
-   ```
-
-2. **Start a local server:**
-   ```bash
-   python -m http.server 8080
-   ```
-
-3. **View at:** `http://localhost:8080`
-
----
-
 ## 📬 Contact & Links
 
 *   **Email:** [2405250@kiit.ac.in](mailto:2405250@kiit.ac.in)
