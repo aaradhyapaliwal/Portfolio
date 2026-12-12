@@ -1,6 +1,6 @@
-# Aaradhya Paliwal | Flutter & AI/ML Developer
+# Aaradhya Paliwal | Portfolio Website
 
-[**Live Demo**](https://aaradya-portfolio.vercel.app/)
+[**Live Demo**](https://aaradyaportfolio.vercel.app/)
 
 A high-performance, scroll-driven developer portfolio designed to showcase cross-platform applications, machine learning research, and intelligent automation systems.
 
