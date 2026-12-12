@@ -1,0 +1,34 @@
+# ------------------------------------------------------------------
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Animation frames folder (excluded from git repository per request)
+Camera_panning_from_left_to_74f4ea50_1080p-ezgif-split/
+
+# Local tooling / dependencies / build output
+node_modules/
+.cache/
+.tmp/
+dist/
+build/
+
+# Local-only config that should never be pushed
+.env
+.env.*
+.claude/
+*.local.html
+
+# Drafts and scratch
+drafts/
+scratch/
+*.bak
